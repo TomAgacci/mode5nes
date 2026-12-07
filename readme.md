@@ -7,7 +7,7 @@ This project is as-is and has no warranty or service. Post your source of the ti
 
 Here's the control scheme to program.
 
-Two Modes for A/B<br>
+Two Modes for B/A<br>
 B/A Strafe-Turn-Hold<br>
 B/A Fire/Activate/Use<br>
 forward and back dpad - run forward and run back<br>
