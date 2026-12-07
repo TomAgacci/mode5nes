@@ -7,10 +7,10 @@ This project is as-is and has no warranty or service. Post your source of the ti
 
 Here's the control scheme to program.
 
-forward and back dpad - run forward and run back
-left and right - strafe/shoot
-Select - Melee/Weapon/Item Select
-Start - Game Menu/Level Menu
-Two Modes
-A/B Strafe-Turn-Hold
-A/B Fire/Activate/Use
+forward and back dpad - run forward and run back<br>
+left and right - strafe/shoot<br>
+Select - Melee/Weapon/Item Select<br>
+Start - Game Menu/Level Menu<br>
+Two Modes<br>
+A/B Strafe-Turn-Hold<br>
+A/B Fire/Activate/Use<br>
